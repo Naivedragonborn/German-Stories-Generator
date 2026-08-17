@@ -1,0 +1,10 @@
+# 忽略生成的音频、字幕、文本及打包文件
+audio/
+subtitles/
+txt/
+zip/
+
+# 忽略 Python 缓存
+__pycache__/
+*.py[cod]
+.env
